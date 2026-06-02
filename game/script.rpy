@@ -68,7 +68,7 @@ default day = 1 #in case we need this for optionally-out-of-order event shenanig
 
 default currentlocation = "" #where you currently are
 
-default pandoraroomread = [0,0,0,0,0,0,0,0,0,0,0] #0=door, 1=wardrobe, 2=bed, 3=table, 4=chair, 5=note, 6=drawers, 7=bin, 8=cactus, 9=clock, 10=speaker
+default pandoraroomread = [0,0,0,0,0,0,0,0,0,0,0,0] #0=door, 1=wardrobe, 2=bed, 3=table, 4=chair, 5=note, 6=drawers, 7=bin, 8=cactus, 9=clock, 10=speaker, 11=lights
 default corrA1read = [0,0,0,0,0,0,0] #0=pandoor, 1=flodoor, 2=dardoor, 3=nikdoor, 4=toidoor, 5=toilet sign, 6=dorm sign
 default corrB1read = [0,0,0,0,0,0,0] #0=closet, 1=emidoor, 2=cardoor, 3=dakdoor, 4=fabdoor, 5=shodoor, 6=shower sign
 default corrC1read = [0,0,0,0,0,0] #0=X1door, 1=nindoor, 2=dexdoor, 3=beldoor, 4=X2door, 5=ratdoor
@@ -293,27 +293,27 @@ label start:
 
 
 screen pandora_room:
-    add "bg pandoraroom"
+    add "location_images/floor_B1/dorms/pandora_bedroom/bg pandora_room_light.png"
 
     imagebutton:
-        xpos 1332
-        ypos 248
+        xpos 1359
+        ypos 125
 
         focus_mask True
 
-        auto "pandora_door %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/door %s.png"
 
         alt "A metal door, with a small peephole in the middle"
 
         action Jump("pandora_door")
 
     imagebutton:
-        xpos 80
-        ypos 240
+        xpos 321
+        ypos 183
 
         focus_mask True
 
-        auto "pandora_wardrobe %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/wardrobe %s.png"
 
         alt "A wooden wardrobe"
 
@@ -321,111 +321,123 @@ screen pandora_room:
         
     imagebutton:
         xpos 0
-        yalign 1.0
+        ypos 578
 
         focus_mask True
 
-        auto "pandora_bed %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/bed %s.png"
 
         alt "A wooden bed. The covers and pillow are grey."
 
         action Jump("pandora_bed")
 
     imagebutton:
-        xpos 632
-        ypos 504
+        xpos 756
+        ypos 493
 
         focus_mask True
 
-        auto "pandora_table %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/table %s.png"
 
         alt "A wooden table. There is a small drawing on top"
 
         action Jump("pandora_table")
 
     imagebutton:
-        xpos 900
-        ypos 472
+        xpos 1006
+        ypos 503
 
         focus_mask True
 
-        auto "pandora_chair %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/chair %s.png"
 
         alt "A wooden chair. It is tucked under a wooden table"
 
         action Jump("pandora_chair")
 
     imagebutton:
-        xpos 792
-        ypos 516
+        xpos 886
+        ypos 526
 
         focus_mask True
 
-        auto "pandora_note %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/note %s.png"
 
         alt "Small piece of paper, on top of the wooden table"
 
         action Jump("pandora_note")
     
     imagebutton:
-        xalign 1.0
-        ypos 572
+        xpos 1389
+        ypos 570
 
         focus_mask True
 
-        auto "pandora_drawers %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/drawers %s.png"
 
         alt "Chest of drawers"
 
         action Jump("pandora_drawers")
 
     imagebutton:
-        xpos 468
-        ypos 600
+        xpos 853
+        ypos 632
 
         focus_mask True
 
-        auto "pandora_bin %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/bin %s.png"
 
         alt "A blue bin"
 
         action Jump("pandora_bin")
 
     imagebutton:
-        xpos 1700
-        ypos 452
+        xpos 1717
+        ypos 426
 
         focus_mask True
 
-        auto "pandora_cactus %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/cactus %s.png"
 
         alt "A green cactus in a brown pot"
 
         action Jump("pandora_cactus")
 
     imagebutton:
-        xpos 1664
-        ypos 112
+        xpos 1628
+        ypos 176
 
         focus_mask True
 
-        auto "pandora_clock %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/clock %s.png"
 
         alt "A clock, it's stopped at 5 minutes to 6."
 
         action Jump("pandora_clock") 
 
     imagebutton:
-        xpos 908
-        ypos 324
+        xpos 894
+        ypos 217
 
         focus_mask True
 
-        auto "pandora_speaker %s"
+        auto "location_images/floor_B1/dorms/pandora_bedroom/speaker %s.png"
 
         alt "A metal speaker embedded in the wall above a table."
 
         action Jump("pandora_speaker")
+
+    imagebutton:
+        xpos 653
+        ypos 32
+
+        focus_mask True
+
+        auto "location_images/floor_B1/dorms/pandora_bedroom/lighting %s.png"
+
+        alt "A flouresent light in the ceiling, and it's partner the lightswitch by the door."
+
+        action Jump("pandora_lights")
 
     if daryaroom == True:
         imagebutton:
@@ -440,15 +452,15 @@ screen pandora_room:
 
             action Jump("pandora_darya")
 
-    add "darkborder":
+    add "border":
         blend "multiply"
-        alpha 0.8
+        #alpha 0.8
 
 
           
 
 label draw_pandora_room:
-    if roomtotal == 11 and flagA == 0:
+    if roomtotal == 12 and flagA == 0:
         $ roomtotal = 0
         jump daryaburstpandoraroom
 
@@ -896,7 +908,20 @@ label pandora_speaker:
             $ pandoraroomread[10] = 1
             jump draw_pandora_room
         
+label pandora_lights:
 
+    if flagA == 0:
+
+        if pandoraroomread[11] == 1:
+            pk "The bedroom lights."
+
+            jump draw_pandora_room
+        elif pandoraroomread[11] == 0:
+            ht "Add some dialgue about the lights here idk maybe she even turns them off and I have to render a dark version with no shadows."
+            
+            $ roomtotal += 1
+            $ pandoraroomread[11] = 1
+            jump draw_pandora_room 
 
 #====================#
 ### Dorms Corridor ###
@@ -5320,7 +5345,7 @@ label allintroviewed:
 
     np "I pull up my profile as I head back to the edge of the room, curious as to what information they might have on me."
 
-    $ profileselect = 12
+    $ profileselect = "pandora"
     $ allowedP = False
     $ quick_menu = False
     window hide dissolve
@@ -5334,7 +5359,7 @@ label allintroviewed:
     np "My Manifest is correctly identified, but that's not really impressive given that I pretty much publicly flaunt that on TV."
     np "More importantly, I hope they at least have Darya's full name because I really want to know what it actually is after all the stupidity she's put me through."
 
-    $ profileselect = 3
+    $ profileselect = "darya"
     window hide dissolve
     show screen profiles with dissolve
 
@@ -5377,7 +5402,7 @@ label allintroviewed:
 
     np "I turn and leave a befuddled Darya behind, deciding to have a look at some of the other profiles."
 
-    $ profileselect = 11
+    $ profileselect = "osanne"
     $ allowedP = False
     $ quick_menu = False
     window hide dissolve
@@ -5389,7 +5414,7 @@ label allintroviewed:
 
     np "Despite everything, I'm glad for her that these people at least seem to respect her botany prowess enough to note it down."
 
-    $ profileselect = 4
+    $ profileselect = "dexter"
     window hide dissolve
     show screen profiles with dissolve
 
@@ -5401,7 +5426,7 @@ label allintroviewed:
     np "There isn't any extra info on what he mentioned earlier."
     np "Though it is interesting to note that only me and Osanne seem to have proper details on our Manifests."
 
-    $ profileselect = 1
+    $ profileselect = "belinda"
     window hide dissolve
     show screen profiles with dissolve
 
@@ -5411,7 +5436,7 @@ label allintroviewed:
 
     np "Is this picture of her the only one they could get? If I recall what she said earlier, this might be security footage from when she stole Luna and Sol."
 
-    $ profileselect = 5
+    $ profileselect = "emilio"
     window hide dissolve
     show screen profiles with dissolve
 
@@ -5422,7 +5447,7 @@ label allintroviewed:
     np "Oh this must be that previous horse he mentioned, it's got markings that Dakota doesn't."
     np "Plus Emilio himself looks a lot younger here, I'd place him at about 15?"
 
-    $ profileselect = 13
+    $ profileselect = "ratna"
     window hide dissolve
     show screen profiles with dissolve
 
@@ -5709,7 +5734,7 @@ label allintroviewed:
     #fade into darya body CG here
     scene bg daryafuckingdies with dissolve
 
-    $ statuses[3] = "Unknown"
+    $ profiles["darya"].status = CharacterStatus.UNKNOWN
 
     np "Panic wracks my body. {i}Is-{/i}"
     np "{i}Is she dead?{/i}"
