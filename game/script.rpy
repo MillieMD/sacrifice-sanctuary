@@ -301,7 +301,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/door %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/door %s.png"
 
         alt "A metal door, with a small peephole in the middle"
 
@@ -313,7 +313,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/wardrobe %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/wardrobe %s.png"
 
         alt "A wooden wardrobe"
 
@@ -325,7 +325,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/bed %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/bed %s.png"
 
         alt "A wooden bed. The covers and pillow are grey."
 
@@ -337,7 +337,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/table %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/table %s.png"
 
         alt "A wooden table. There is a small drawing on top"
 
@@ -349,7 +349,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/chair %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/chair %s.png"
 
         alt "A wooden chair. It is tucked under a wooden table"
 
@@ -361,7 +361,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/note %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/note %s.png"
 
         alt "Small piece of paper, on top of the wooden table"
 
@@ -373,7 +373,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/drawers %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/drawers %s.png"
 
         alt "Chest of drawers"
 
@@ -385,7 +385,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/bin %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/bin %s.png"
 
         alt "A blue bin"
 
@@ -397,7 +397,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/cactus %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/cactus %s.png"
 
         alt "A green cactus in a brown pot"
 
@@ -409,7 +409,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/clock %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/clock %s.png"
 
         alt "A clock, it's stopped at 5 minutes to 6."
 
@@ -421,7 +421,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/speaker %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/speaker %s.png"
 
         alt "A metal speaker embedded in the wall above a table."
 
@@ -433,7 +433,7 @@ screen pandora_room:
 
         focus_mask True
 
-        auto "location_images/floor_B1/dorms/pandora_bedroom/lighting %s.png"
+        auto "location_images/floor_B1/dorms/rooms/pandora_bedroom/lighting %s.png"
 
         alt "A flouresent light in the ceiling, and it's partner the lightswitch by the door."
 
